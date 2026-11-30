@@ -20,14 +20,14 @@ puis analyser des flux agrégés et/ou filtrés par port de départ, d’arrivé
 
 Références bibliographiques :
 - Plumejeaud-Perreau, Christine, Mélissa Mimouni, Alain Bouju, Christian Pfister-Langanay, Thierry Sauzeau, et Silvia Marzagalli. 2021. « Un gazetier des places portuaires françaises du xviiie siècle ».
-- Plumejeaud-Perreau, Christine, et Bernard Pradines. 2026. « Vérifier des routes maritimes passées via une cartographie interactive ». Mappemonde 141. https://doi.org/10.4000/15v4s. 
+- Plumejeaud-Perreau, Christine, et Bernard Pradines. 2026. « Vérifier des routes maritimes passées via une cartographie interactive ». Mappemonde 141. [https://doi.org/10.4000/15v4s] 
 - Plumejeaud-Perreau, Christine, Silvia Marzagalli, Pierre Niccolò Sofia, et Robin De Mourat. 2023. « Curation en interdisciplinarité d’une base de données historique : de Navigocorpus à Portic, ou de la qualification de l’incertitude ». 
 
 
 **Ressources**
-- Liens vers le projet : (https://anr.portic.fr/acces-visualisations/)
+- Liens vers le projet : [https://anr.portic.fr/acces-visualisations/]
 
-- Connexion au webinaire : (https://visio.numerique.gouv.fr/wnn-sthg-mqr)
+- Connexion au webinaire : [https://visio.numerique.gouv.fr/wnn-sthg-mqr]
 - [Diaporama de la présentation] *à venir*
 - 📺 [Capture vidéo de la présentation] *à venir*
 
