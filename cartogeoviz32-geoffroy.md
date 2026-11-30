@@ -4,8 +4,9 @@ _Géovisualiser pour explorer des mouvements commerciaux maritimes historiques_
 
 par Géraldine GEOFFROY, Assistante technique, Université Côte d’Azur et Christine PLUMEJEAUD-PERREAU, Ingénieure de recherche en géomatique, UMR Migrinter (Poitiers)
 
-![alt text](img/imgSCatteauTerritoireEnChiffres.png)
+![alt text](img/Image1_portic.png)
 
+![alt text](img/Image2_portic.png)
 
 
 **Résumé** : 
