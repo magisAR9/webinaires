@@ -25,9 +25,9 @@ Références bibliographiques :
 
 
 **Ressources**
-- Liens vers le projet : https://anr.portic.fr/acces-visualisations/
+- Liens vers le projet : (https://anr.portic.fr/acces-visualisations/)
 
-- Connexion au webinaire : https://visio.numerique.gouv.fr/wnn-sthg-mqr
+- Connexion au webinaire : (https://visio.numerique.gouv.fr/wnn-sthg-mqr)
 - [Diaporama de la présentation] *à venir*
 - 📺 [Capture vidéo de la présentation] *à venir*
 
