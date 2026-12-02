@@ -26,8 +26,8 @@ Références bibliographiques :
 
 **Ressources**
 - Suivre le projet : https://anr.portic.fr/acces-visualisations/ <br/> 
-- Diaporama de la présentation *à venir*
-- 📺 Capture vidéo de la présentation *à venir*
+- [Diaporama de la présentation](https://cloud.univ-grenoble-alpes.fr/s/JX97pAMTcFZYYjz)
+- 📺 [Capture vidéo de la présentation](https://cloud.univ-grenoble-alpes.fr/s/X5pBkj4sPJjtbYc)
 
 **se connecter**
 - Connexion au webinaire : https://visio.numerique.gouv.fr/wnn-sthg-mqr <br/> 
