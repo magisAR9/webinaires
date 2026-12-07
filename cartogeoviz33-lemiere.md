@@ -1,6 +1,6 @@
 ## Webinaire Carte Blanche #33 -
 
-**Mardi 19 janvier 2027 (12h30-13h30)** </br>
+**Mardi 19 janvier 2027 (12h30-13h30)** 
 
 _De la donnée à la carte : informer sur l’accessibilité des espaces naturels_ </br>
 
@@ -17,7 +17,7 @@ géographique fondée sur les données. Ses travaux portent sur l’analyse des 
 et de cartographier les différentes dimensions de l’accessibilité. L’objectif est de développer des méthodes et des outils géographiques permettant de mieux mesurer, 
 représenter et comprendre l’accessibilité des espaces naturels.
   
-**Ressources** </br>
+**Ressources** 
 - [Support de la présentation]_à venir_)
 
 - 📺 [Video du webinaire] (_à venir_)
