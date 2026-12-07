@@ -1,8 +1,8 @@
 ## Webinaire Carte Blanche #33 -
 
-**Mardi 19 janvier 2027 (12h30-13h30)** 
+**Mardi 19 janvier 2027 (12h30-13h30)**
 
-_De la donnée à la carte : informer sur l’accessibilité des espaces naturels_ </br>
+_De la donnée à la carte : informer sur l’accessibilité des espaces naturels_
 
 par [Marie Lemière](https://fr.linkedin.com/in/marie-lemi%C3%A8re-146150n), doctorante en géographie à l'Université Gustave Eiffel/GéoData et cheffe de projet des espaces naturels et des JOP Alpes 2030 
 à la Délégation ministérielle à l'accessibilité - Ministère de l'Ecologie
@@ -23,6 +23,6 @@ représenter et comprendre l’accessibilité des espaces naturels.
 - 📺 [Video du webinaire] (_à venir_)
 
 **Se connecter**
-- Connexion au webinaire (lien à venir)
+- Connexion au webinaire (_lien à venir_)
   
 Retour à l'accueil des [Webinaires Cartes Blanches](https://github.com/magisAR9/webinaires)
