@@ -12,8 +12,8 @@ _Séjour handi au Mont Lozere, Sources du Tarn (© Handi Cap Evasion)_
 ![](img/HD_PNC_Sejour_Handi.jpg)
 
 
-**Résumé** :  En tant que doctorante, j’étudie l’accessibilité des espaces naturels aux personnes en situation de handicap à travers une approche 
-géographique fondée sur les données. Mes travaux portent sur l’analyse des informations disponibles, leur qualité et leur structuration, afin de caractériser 
+**Résumé** :  En tant que doctorante, Marie Lemière étudie l’accessibilité des espaces naturels aux personnes en situation de handicap à travers une approche 
+géographique fondée sur les données. Ses travaux portent sur l’analyse des informations disponibles, leur qualité et leur structuration, afin de caractériser 
 et de cartographier les différentes dimensions de l’accessibilité. L’objectif est de développer des méthodes et des outils géographiques permettant de mieux mesurer, 
 représenter et comprendre l’accessibilité des espaces naturels.
   
