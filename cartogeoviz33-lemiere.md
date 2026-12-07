@@ -22,5 +22,7 @@ représenter et comprendre l’accessibilité des espaces naturels.
 
 - 📺 [Video du webinaire] (_à venir_)
 
-
+**Se connecter**
+- Connexion au webinaire (lien à venir)
+  
 Retour à l'accueil des [Webinaires Cartes Blanches](https://github.com/magisAR9/webinaires)
