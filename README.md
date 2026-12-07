@@ -11,13 +11,11 @@ Dans le cadre de ses activité, l'AR9 propose une série de Webinaires mensuels 
 
 ## Prochain Webinaire (12h30-13h30)
 
-* Carte blanche #32 - mercredi 2 décembre 2026 : **Géraldine GEOFFROY**, Assistante technique, Université Côte d’Azur et **Christine PLUMEJEAUD-PERREAU**, Ingénieure de recherche en géomatique, UMR Migrinter (Poitiers), [Portic Visualisation](http://explore1.portic.fr/) : [_Géovisualiser pour explorer des mouvements commerciaux maritimes historiques_](https://magisar9.github.io/webinaires/cartogeoviz32-geoffroy.html), animation : Françoise Bahoken.
+* Carte blanche #33 - mardi 19 janvier 2027 : **Marie LEMIERE**, Doctorante en géographie à l'Université Gustave Eiffel/GéoData et Cheffe de projet Accessibilité des espaces naturels et des JOP Alpes 2030 à la Délégation ministérielle à l'accessibilité : [_De la donnée à la carte : informer sur l’accessibilité des espaces naturels_](https://magisar9.github.io/webinaires/cartogeoviz33-lemiere.html), animation : Fanny Di Tursi.
 
 ## Webinaires à venir :calendar:
 
 _l'AR09 souhaite mettre en avant depuis 2025 les profils féminins et les femmes géomaticiennes, qui seront dès lors prioritaires sur la programmation des webinaires._
-
-* Carte blanche #33 - mardi 19 janvier 2027 : **Marie LEMIERE**, Doctorante en géographie à l'Université Gustave Eiffel/GéoData et Cheffe de projet Accessibilité des espaces naturels et des JOP Alpes 2030 à la Délégation ministérielle à l'accessibilité : [_De la donnée à la carte : informer sur l’accessibilité des espaces naturels_](https://magisar9.github.io/webinaires/cartogeoviz33-lemiere.html), animation : Fanny Di Tursi.
 
 * Carte blanche #34 - _jour à préciser_ février 2027 : **Edgar LEJEUNE**, Post-Doctorant en Histoire et philosophie des sciences, Chaire d'Excellence en Édition Numérique, Université de Rouen : _Computing without computer en analyse graphique (titre provisoire)_, animation : Suzanne Catteau.
 
@@ -30,6 +28,9 @@ _l'AR09 souhaite mettre en avant depuis 2025 les profils féminins et les femmes
 *  Carte blanche #38 - _jour à préciser_ mai 2027 : **prénom NOM**, Fonction, Institution de rattachement :  _Titre à venir_, animation : Fanny Di Tursi.
   
 ## Webinaires passés
+
+▶️ Carte blanche #32 - mercredi 2 décembre 2026 : **Géraldine GEOFFROY**, Assistante technique, Université Côte d’Azur et **Christine PLUMEJEAUD-PERREAU**, Ingénieure de recherche en géomatique, UMR Migrinter (Poitiers), [Portic Visualisation](http://explore1.portic.fr/) : [_Géovisualiser pour explorer des mouvements commerciaux maritimes historiques_](https://magisar9.github.io/webinaires/cartogeoviz32-geoffroy.html), animation : Françoise Bahoken.
+
 
 ▶️ Carte blanche #31 - mardi 3 novembre 2026 : par **[Delphine MONTAGNE](https://tree.univ-pau.fr/fr/organisation/membres/cv-dmontagne001-fr.html)**,  wikimédienne en résidence, [URFIST](https://urfist.chartes.psl.eu/)  de Paris (École des chartes-PSL)., _[(Géo)visualiser les communs : explorations autour des données de Wikidata et OpenStreetMap_](https://magisar9.github.io/webinaires/cartogeoviz31-montagne.html), animation : _Étienne Côme_.
 
