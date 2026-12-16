@@ -15,8 +15,6 @@ Dans le cadre de ses activité, l'AR9 propose une série de Webinaires mensuels 
 
 ## Webinaires à venir :calendar:
 
-_l'AR09 souhaite mettre en avant depuis 2025 les profils féminins et les femmes géomaticiennes, qui seront dès lors prioritaires sur la programmation des webinaires._
-
 * Carte blanche #34 - _jour à préciser_ février 2027 : **Edgar LEJEUNE**, Post-Doctorant en Histoire et philosophie des sciences, Chaire d'Excellence en Édition Numérique, Université de Rouen : _Computing without computer en analyse graphique (titre provisoire)_, animation : Suzanne Catteau.
 
 * Carte blanche #35 - jeudi 11 mars 2027 : **Mathieu VIRY, Timothée GIRAUD**, Ingénieurs de recherche CNRS  en informatique et en Sciences de l'information géographique, UAR Riate et **Hughes PECOUT**, Ingénieur d'études CNRS en Sciences de l'information géographique, UMR Géographie-Cités : _Hello Mapsf.gui ! (titre provisoire)_, animation : Étienne Côme.
@@ -25,15 +23,24 @@ _l'AR09 souhaite mettre en avant depuis 2025 les profils féminins et les femmes
 
 *  Carte blanche #37 - _jour à préciser_ mai 2027 : **Louisette GARCIN**, Maîtresse de conférences en géographie au LASTIG, Université Gustave Eiffel :  _Titre à venir_, animation : Fanny Di Tursi.
 
-*  Carte blanche #38 - _jour à préciser_ mai 2027 : **prénom NOM**, Fonction, Institution de rattachement :  _Titre à venir_, animation : Fanny Di Tursi.
+*  Carte blanche #38 - _jour à préciser_ juin 2027 : **Patrice MITRANO et collègues**, Fonction, Atelier de Cartographie de Sciences Po Paris :  _Khartis - nouvelle version 2 (titre provisoire)_, animation : _à préciser_.
+
+* Carte blanche #39 - _jour à préciser_ juillet 2027 : **prénom NOM**, Fonction, organisme, _titre_, animation : _à préciser_.
+
+* Carte blanche #40 - _jour à préciser_ septembre 2027 : **prénom NOM**, Fonction, organisme, _titre_, animation : _à préciser_.
   
-## Webinaires passés
 
-▶️ Carte blanche #32 - mercredi 2 décembre 2026 : **Géraldine GEOFFROY**, Assistante technique, Université Côte d’Azur et **Christine PLUMEJEAUD-PERREAU**, Ingénieure de recherche en géomatique, UMR Migrinter (Poitiers), [Portic Visualisation](http://explore1.portic.fr/) : [_Géovisualiser pour explorer des mouvements commerciaux maritimes historiques_](https://magisar9.github.io/webinaires/cartogeoviz32-geoffroy.html), animation : Françoise Bahoken.
+## Webinaires passés : mandat 2027-2032
 
 
-▶️ Carte blanche #31 - mardi 3 novembre 2026 : par **[Delphine MONTAGNE](https://tree.univ-pau.fr/fr/organisation/membres/cv-dmontagne001-fr.html)**,  wikimédienne en résidence, [URFIST](https://urfist.chartes.psl.eu/)  de Paris (École des chartes-PSL)., _[(Géo)visualiser les communs : explorations autour des données de Wikidata et OpenStreetMap_](https://magisar9.github.io/webinaires/cartogeoviz31-montagne.html), animation : _Étienne Côme_.
+  
+## Webinaires passés : mandat 2022-2026
 
+_Pour l'année 2026, l'AR09 avait souhaité mettre en avant les profils féminins et les femmes géomaticiennes, qui furent prioritaires sur la programmation des webinaires_
+
+▶️ Carte blanche #32 - mercredi 2 décembre 2026 : **Géraldine GEOFFROY**, Assistante technique, Université Côte d’Azur et **Christine PLUMEJEAUD-PERREAU**, Ingénieure de recherche en géomatique, UMR Migrinter (Poitiers), [Portic Visualisation](http://explore1.portic.fr/) : [_Géovisualiser pour explorer des mouvements commerciaux maritimes historiques_](https://magisar9.github.io/webinaires/cartogeoviz32-geoffroy.html).
+
+▶️ Carte blanche #31 - mardi 3 novembre 2026 : par **[Delphine MONTAGNE](https://tree.univ-pau.fr/fr/organisation/membres/cv-dmontagne001-fr.html)**,  wikimédienne en résidence, [URFIST](https://urfist.chartes.psl.eu/)  de Paris (École des chartes-PSL)., _[(Géo)visualiser les communs : explorations autour des données de Wikidata et OpenStreetMap_](https://magisar9.github.io/webinaires/cartogeoviz31-montagne.html).
 
 ▶️ Carte blanche #30 - jeudi 15 octobre 2026 : **Suzanne CATTEAU**, Docteure en Géographie, Géomaticienne, Agence d'attractivité et de développement de Redon (Bretagne), _[Échos de la recherche dans la production de cartes et la géovisualisation de données au niveau d’une agglomération rurale](https://magisar9.github.io/webinaires/cartogeoviz30_catteau.html)_.
 
